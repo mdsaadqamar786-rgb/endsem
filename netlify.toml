@@ -1,0 +1,6 @@
+# Plain static site: a single self-contained HTML page (no framework, no dependencies).
+# The page is named "index (4).html" rather than index.html, so the build copies it
+# into a publish folder as index.html so it is served at the site root.
+[build]
+  command = "mkdir -p dist && cp 'index (4).html' dist/index.html"
+  publish = "dist"
